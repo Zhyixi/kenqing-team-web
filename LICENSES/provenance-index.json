@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "generator": "ink_asset_pipeline.provenance.v2",
+  "max_archive_bytes": 94371840,
+  "archives": [
+    {
+      "filename": "Higgsfield-ink-originals.zip",
+      "kind": "static",
+      "bytes": 59678276,
+      "sha256": "00673e14aa5bd3820c67c699aa0fff68484a6f3ce84cd37f419c53e170d21a23",
+      "looks": [
+        "academy",
+        "auntie",
+        "bear",
+        "chief",
+        "drop",
+        "duck",
+        "duckling",
+        "editor",
+        "helmsman",
+        "influencer",
+        "lifeboat",
+        "page",
+        "paparazzi",
+        "pillar",
+        "poll",
+        "pundit",
+        "reporter",
+        "stream",
+        "troll",
+        "truck"
+      ]
+    },
+    {
+      "filename": "Higgsfield-ink-motions-01.zip",
+      "kind": "motion",
+      "bytes": 29384792,
+      "sha256": "0103402b752a5bca0e92493c9fe308c8ad19ad3ca619fefd4a52c36c2dd5236a",
+      "looks": [
+        "academy",
+        "auntie",
+        "bear",
+        "chief",
+        "drop",
+        "duck",
+        "duckling",
+        "reporter",
+        "troll"
+      ]
+    }
+  ],
+  "motion_looks": [
+    "academy",
+    "auntie",
+    "bear",
+    "chief",
+    "drop",
+    "duck",
+    "duckling",
+    "reporter",
+    "troll"
+  ]
+}

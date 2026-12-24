@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "generator": "build_program_tokens.v1",
+  "archives": [
+    {
+      "filename": "Program-token-sources.zip",
+      "kind": "program",
+      "bytes": 677095,
+      "sha256": "e28e52902daa14fdddfff1a249481956221ec8b710accd0fb2102476fc901ca7",
+      "program_units": [
+        "tag"
+      ],
+      "program_motions": [
+        "tag"
+      ],
+      "visual_aliases": {
+        "supporter": "auntie"
+      },
+      "source_ledger": "program_source_ledger.json"
+    }
+  ]
+}
