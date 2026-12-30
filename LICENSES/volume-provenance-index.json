@@ -1,0 +1,634 @@
+{
+  "presentation": "volume_2_5d",
+  "new_generation_calls": 0,
+  "paid_calls": 0,
+  "files": [
+    {
+      "file": "game_team/assets/art/higgsfield/pillar.png",
+      "bytes": 1371772,
+      "sha256": "390f16bcb55344f76bb59afadc5dc2e5754a74fc3c6c6a164e8e70e98549aba4"
+    },
+    {
+      "file": "game_team/assets/volume/card_absurd.png",
+      "bytes": 124225,
+      "sha256": "570aaa9224a213f4bfb82c4dad89003cffcd0b58b1ecbda726e98ca09fcf4b5e"
+    },
+    {
+      "file": "game_team/assets/volume/card_army.png",
+      "bytes": 118542,
+      "sha256": "35424b49236a09dd33511bb99a9621e8a16bf864781ebb0aee00840a483a9afe"
+    },
+    {
+      "file": "game_team/assets/volume/card_ask.png",
+      "bytes": 124225,
+      "sha256": "570aaa9224a213f4bfb82c4dad89003cffcd0b58b1ecbda726e98ca09fcf4b5e"
+    },
+    {
+      "file": "game_team/assets/volume/card_ask_again.png",
+      "bytes": 124225,
+      "sha256": "570aaa9224a213f4bfb82c4dad89003cffcd0b58b1ecbda726e98ca09fcf4b5e"
+    },
+    {
+      "file": "game_team/assets/volume/card_blacklist.png",
+      "bytes": 129910,
+      "sha256": "94c4252409e448fa2d19d56073df98174c654964dc99086a863b4c65d7704962"
+    },
+    {
+      "file": "game_team/assets/volume/card_blank_check.png",
+      "bytes": 82422,
+      "sha256": "8900f4c473d74bdaec1321f43934d6af9fdc0a8fcd1008da696dcd6bdf071cca"
+    },
+    {
+      "file": "game_team/assets/volume/card_chanty.png",
+      "bytes": 117653,
+      "sha256": "694849c7fc08c50f502a7190d15674fc9ec455039651f36ca74ab7ada201f7b2"
+    },
+    {
+      "file": "game_team/assets/volume/card_crew_call.png",
+      "bytes": 117653,
+      "sha256": "694849c7fc08c50f502a7190d15674fc9ec455039651f36ca74ab7ada201f7b2"
+    },
+    {
+      "file": "game_team/assets/volume/card_debate.png",
+      "bytes": 108725,
+      "sha256": "3d62f6efa327db096eabc0f5f76a74082bef2ea4a2bc5b142fb4a2d1c5692628"
+    },
+    {
+      "file": "game_team/assets/volume/card_debunk.png",
+      "bytes": 129910,
+      "sha256": "94c4252409e448fa2d19d56073df98174c654964dc99086a863b4c65d7704962"
+    },
+    {
+      "file": "game_team/assets/volume/card_drill.png",
+      "bytes": 117653,
+      "sha256": "694849c7fc08c50f502a7190d15674fc9ec455039651f36ca74ab7ada201f7b2"
+    },
+    {
+      "file": "game_team/assets/volume/card_duck_team.png",
+      "bytes": 134271,
+      "sha256": "d429e72f327b95dffd1345c71e77807e8cfcf1d867eee44f2aafc2cc9cd945bc"
+    },
+    {
+      "file": "game_team/assets/volume/card_forward.png",
+      "bytes": 115441,
+      "sha256": "9146b71227c6969f4eecb3e5b91232e01b872e11ec62dbeeb6d3a5ba45c5f25a"
+    },
+    {
+      "file": "game_team/assets/volume/card_frenzy.png",
+      "bytes": 117653,
+      "sha256": "694849c7fc08c50f502a7190d15674fc9ec455039651f36ca74ab7ada201f7b2"
+    },
+    {
+      "file": "game_team/assets/volume/card_hearing.png",
+      "bytes": 152571,
+      "sha256": "9ed7dd1314d991fd38bb184221b4de4d147deaa1e8bcce91c2b069af7db6c010"
+    },
+    {
+      "file": "game_team/assets/volume/card_highlight.png",
+      "bytes": 134271,
+      "sha256": "d429e72f327b95dffd1345c71e77807e8cfcf1d867eee44f2aafc2cc9cd945bc"
+    },
+    {
+      "file": "game_team/assets/volume/card_interrupt.png",
+      "bytes": 146423,
+      "sha256": "c1a4d09d674779a79122e4154a727a9baf9d6969986ebed4024c3dae57c27740"
+    },
+    {
+      "file": "game_team/assets/volume/card_kit.png",
+      "bytes": 129910,
+      "sha256": "94c4252409e448fa2d19d56073df98174c654964dc99086a863b4c65d7704962"
+    },
+    {
+      "file": "game_team/assets/volume/card_label.png",
+      "bytes": 115441,
+      "sha256": "9146b71227c6969f4eecb3e5b91232e01b872e11ec62dbeeb6d3a5ba45c5f25a"
+    },
+    {
+      "file": "game_team/assets/volume/card_letter.png",
+      "bytes": 82422,
+      "sha256": "8900f4c473d74bdaec1321f43934d6af9fdc0a8fcd1008da696dcd6bdf071cca"
+    },
+    {
+      "file": "game_team/assets/volume/card_letters.png",
+      "bytes": 82422,
+      "sha256": "8900f4c473d74bdaec1321f43934d6af9fdc0a8fcd1008da696dcd6bdf071cca"
+    },
+    {
+      "file": "game_team/assets/volume/card_old_posts.png",
+      "bytes": 107702,
+      "sha256": "864740b22895f9a09d0b54ede0e6922caebd0b591c0c36a0c0b3b2a948a461ce"
+    },
+    {
+      "file": "game_team/assets/volume/card_people.png",
+      "bytes": 124225,
+      "sha256": "570aaa9224a213f4bfb82c4dad89003cffcd0b58b1ecbda726e98ca09fcf4b5e"
+    },
+    {
+      "file": "game_team/assets/volume/card_point_order.png",
+      "bytes": 146423,
+      "sha256": "c1a4d09d674779a79122e4154a727a9baf9d6969986ebed4024c3dae57c27740"
+    },
+    {
+      "file": "game_team/assets/volume/card_pr_memo.png",
+      "bytes": 131011,
+      "sha256": "3f9e26d629ed314c1ddba2eed9a273fdca02d0945e6fadc29d1d5a0a5b964221"
+    },
+    {
+      "file": "game_team/assets/volume/card_raid_order.png",
+      "bytes": 107702,
+      "sha256": "864740b22895f9a09d0b54ede0e6922caebd0b591c0c36a0c0b3b2a948a461ce"
+    },
+    {
+      "file": "game_team/assets/volume/card_rally.png",
+      "bytes": 118542,
+      "sha256": "35424b49236a09dd33511bb99a9621e8a16bf864781ebb0aee00840a483a9afe"
+    },
+    {
+      "file": "game_team/assets/volume/card_records.png",
+      "bytes": 131806,
+      "sha256": "6e926d9e55727d131d2237ba0527009ec623e622a08fa85d906fedb516664385"
+    },
+    {
+      "file": "game_team/assets/volume/card_reserve.png",
+      "bytes": 100305,
+      "sha256": "84504302512d19e9135e8f2ba68d4ca2aeb43b4f56c138f318ee089823f4bfcf"
+    },
+    {
+      "file": "game_team/assets/volume/card_screenshot.png",
+      "bytes": 115441,
+      "sha256": "9146b71227c6969f4eecb3e5b91232e01b872e11ec62dbeeb6d3a5ba45c5f25a"
+    },
+    {
+      "file": "game_team/assets/volume/card_slam.png",
+      "bytes": 124225,
+      "sha256": "570aaa9224a213f4bfb82c4dad89003cffcd0b58b1ecbda726e98ca09fcf4b5e"
+    },
+    {
+      "file": "game_team/assets/volume/card_smear.png",
+      "bytes": 108725,
+      "sha256": "3d62f6efa327db096eabc0f5f76a74082bef2ea4a2bc5b142fb4a2d1c5692628"
+    },
+    {
+      "file": "game_team/assets/volume/card_spam.png",
+      "bytes": 117653,
+      "sha256": "694849c7fc08c50f502a7190d15674fc9ec455039651f36ca74ab7ada201f7b2"
+    },
+    {
+      "file": "game_team/assets/volume/card_statute.png",
+      "bytes": 82422,
+      "sha256": "8900f4c473d74bdaec1321f43934d6af9fdc0a8fcd1008da696dcd6bdf071cca"
+    },
+    {
+      "file": "game_team/assets/volume/card_surge.png",
+      "bytes": 107702,
+      "sha256": "864740b22895f9a09d0b54ede0e6922caebd0b591c0c36a0c0b3b2a948a461ce"
+    },
+    {
+      "file": "game_team/assets/volume/card_weird.png",
+      "bytes": 124225,
+      "sha256": "570aaa9224a213f4bfb82c4dad89003cffcd0b58b1ecbda726e98ca09fcf4b5e"
+    },
+    {
+      "file": "game_team/assets/volume/catalog.json",
+      "bytes": 130300,
+      "sha256": "df71294a10c9bdeb9e24cada83c50557d4ee3f9bd43dfcb3536c7ec876bbfe07"
+    },
+    {
+      "file": "game_team/assets/volume/environment_depth.png",
+      "bytes": 38767,
+      "sha256": "5aa6884507196c5f6a4e4e58fbfe748f2d6b83703ed2149f22c2ff765c84bdf2"
+    },
+    {
+      "file": "game_team/assets/volume/environment_glow.png",
+      "bytes": 59247,
+      "sha256": "97a88d05433fda7b71a8808a16419235d0c216500e424cd39562100876bb2df8"
+    },
+    {
+      "file": "game_team/assets/volume/environment_market.jpg",
+      "bytes": 301874,
+      "sha256": "077aeebe52bbeec0557a0b783721f1dcbc38bc3602cfac91256f18027600cea0"
+    },
+    {
+      "file": "game_team/assets/volume/intro.ogv",
+      "bytes": 14405980,
+      "sha256": "cf9063842f6f6459d9c223c56e592d6eba0aea632ddf826bacb69692a4f71f0c"
+    },
+    {
+      "file": "game_team/assets/volume/intro_fallback_00.jpg",
+      "bytes": 44786,
+      "sha256": "29f45f4ccf82e979846d6e4b39cfa5cdf582fd598a37d6540094c8860814d4f1"
+    },
+    {
+      "file": "game_team/assets/volume/intro_fallback_01.jpg",
+      "bytes": 75898,
+      "sha256": "6aea842bfb0b5a900d35b09489346a8bc262f6a481a7894e212c41f28e498e19"
+    },
+    {
+      "file": "game_team/assets/volume/intro_fallback_02.jpg",
+      "bytes": 48342,
+      "sha256": "815ff01b7c0bc0b494d8d42d6032808349aa311374efaf23b877a99de54b7b94"
+    },
+    {
+      "file": "game_team/assets/volume/intro_fallback_03.jpg",
+      "bytes": 69190,
+      "sha256": "fc713f671459615e1b9560840b7edfc8d96c32d655ad12070490b9016d431b20"
+    },
+    {
+      "file": "game_team/assets/volume/intro_fallback_04.jpg",
+      "bytes": 62219,
+      "sha256": "d3631055e9bbdff266f6097a0502282905ea29f21008b4f368ff2d1e23fd18ca"
+    },
+    {
+      "file": "game_team/assets/volume/intro_fallback_05.jpg",
+      "bytes": 33742,
+      "sha256": "0493e996e17a98bf2050f8bb4dd710c7984e599a67af00bd4b3c51ce0cb2e145"
+    },
+    {
+      "file": "game_team/assets/volume/intro_fallback_06.jpg",
+      "bytes": 37578,
+      "sha256": "54693b71b842cea88007baab84ece37d4cdde347e41d7c0b017c757962951399"
+    },
+    {
+      "file": "game_team/assets/volume/intro_fallback_07.jpg",
+      "bytes": 42298,
+      "sha256": "09bc09d1baed3c24ce0023ae73b6f450a288c78ba0f0ddaecd6535ef9cfa5eb7"
+    },
+    {
+      "file": "game_team/assets/volume/intro_fallback_08.jpg",
+      "bytes": 3282,
+      "sha256": "9bc691ce2ae131e5ed9f589935618f40266b3a89e208a77694dcc748f6ca2fef"
+    },
+    {
+      "file": "game_team/assets/volume/motion_bear_attack.png",
+      "bytes": 801888,
+      "sha256": "329b23d29a7d8af9a3caccb49c9136b27647f69b436663ebb25fb2422e8cc0d4"
+    },
+    {
+      "file": "game_team/assets/volume/motion_duck_attack.png",
+      "bytes": 885172,
+      "sha256": "33c776b643728d4b409440d8516983fed15536273f3a20693229e89632a11dde"
+    },
+    {
+      "file": "game_team/assets/volume/portrait_bear.png",
+      "bytes": 78687,
+      "sha256": "249a41e3df6ac294fb135a20f082faeefeb3535a2ec236c1a704027e6dea12fa"
+    },
+    {
+      "file": "game_team/assets/volume/portrait_duck.png",
+      "bytes": 74028,
+      "sha256": "268858fca84438ca560c8da2f1e269d4dfc88f67296c53495023c2219afc6ee5"
+    },
+    {
+      "file": "game_team/assets/volume/source_manifest.json",
+      "bytes": 1926,
+      "sha256": "491ead17be6faa44474d0bd117b77ee4e41cccebd50d708f357975f4c95609eb"
+    },
+    {
+      "file": "game_team/assets/volume/taiwan_map.jpg",
+      "bytes": 125455,
+      "sha256": "3103369bcff08e05d68bd36bcd6e6fa2ec6c1e6eecaba6ab03ae4cceeadfcaea"
+    },
+    {
+      "file": "game_team/assets/volume/taiwan_map_depth.png",
+      "bytes": 38187,
+      "sha256": "6059d71fcd274251e8ef398933daf8246a87c1aea7dfaca2be20629507c92d71"
+    },
+    {
+      "file": "game_team/assets/volume/taiwan_map_glow.png",
+      "bytes": 45392,
+      "sha256": "c7a1019c74b3ce2b592a4f8d3c0093aee881dd89f332197249be13a7736118e9"
+    },
+    {
+      "file": "game_team/assets/volume/unit_academy.png",
+      "bytes": 82015,
+      "sha256": "22084c660564201d7c24e40f7348791b9e9e7b3708657e941cf551abd2a75a27"
+    },
+    {
+      "file": "game_team/assets/volume/unit_auntie.png",
+      "bytes": 99421,
+      "sha256": "9f28665eba32b202af9e06129bb1d17513fb2162c7eddd58a59f0c0caff1cad6"
+    },
+    {
+      "file": "game_team/assets/volume/unit_bear.png",
+      "bytes": 206917,
+      "sha256": "3cd8612846be6cde04261f2364e07a0c1a274ccf8a671d7e60635977ec9dfd9a"
+    },
+    {
+      "file": "game_team/assets/volume/unit_chief.png",
+      "bytes": 96164,
+      "sha256": "452aec5b428687e23e4d21249aea9273ed79e8d6e089d1242395cf4824245151"
+    },
+    {
+      "file": "game_team/assets/volume/unit_drop.png",
+      "bytes": 60629,
+      "sha256": "9a48a8373b074a84079c8210c9f2c1aade171430a6fba4824f0ab54edb456213"
+    },
+    {
+      "file": "game_team/assets/volume/unit_duck.png",
+      "bytes": 322821,
+      "sha256": "db1f64e16317f572051cb8c35e103ef2becfe5060e8ba8a38fa99e69c767a26a"
+    },
+    {
+      "file": "game_team/assets/volume/unit_duckling.png",
+      "bytes": 322821,
+      "sha256": "db1f64e16317f572051cb8c35e103ef2becfe5060e8ba8a38fa99e69c767a26a"
+    },
+    {
+      "file": "game_team/assets/volume/unit_editor.png",
+      "bytes": 76241,
+      "sha256": "7883d8e99a2d36a8dc0ae99904b4d14ad70d5a61fdfc6fcf08be011c6b299e19"
+    },
+    {
+      "file": "game_team/assets/volume/unit_helmsman.png",
+      "bytes": 92625,
+      "sha256": "ccf9fe1c426f28840b451f7abef5b930305c8f512ce09039f54c11a897f2a07f"
+    },
+    {
+      "file": "game_team/assets/volume/unit_influencer.png",
+      "bytes": 85994,
+      "sha256": "b9c009f6f796f204d286bc8201c5eacb6170cb7977211fb776d0dc2e5c6d7eff"
+    },
+    {
+      "file": "game_team/assets/volume/unit_lifeboat.png",
+      "bytes": 147206,
+      "sha256": "9dbd2444addc557bc18f836a6a34ed8d13cbbacc4cef274b1638ef6d893b2b89"
+    },
+    {
+      "file": "game_team/assets/volume/unit_page.png",
+      "bytes": 76348,
+      "sha256": "c55d5c84af1716df19c08db7e37dd4f16c3fc38840d89d81c6090eca4a65969e"
+    },
+    {
+      "file": "game_team/assets/volume/unit_paparazzi.png",
+      "bytes": 293989,
+      "sha256": "9ce20afd55bdd33a9b57a1ae4210e2b46c0b40486e1730025a748a8008231d97"
+    },
+    {
+      "file": "game_team/assets/volume/unit_pillar.png",
+      "bytes": 335407,
+      "sha256": "9cfcde5041b0308902c6663bbcb94b34f27173d16a3379988dbe4f53568e2e49"
+    },
+    {
+      "file": "game_team/assets/volume/unit_poll.png",
+      "bytes": 98784,
+      "sha256": "a5cdd0a7e0667eeb91f4f8defb4b4be2799e03a68f1594938e80f090332ff7ad"
+    },
+    {
+      "file": "game_team/assets/volume/unit_pundit.png",
+      "bytes": 227432,
+      "sha256": "0b89b05064b58d32e99f830852ec29e24215191aaee1233f85213e5924d4fdfa"
+    },
+    {
+      "file": "game_team/assets/volume/unit_reporter.png",
+      "bytes": 92710,
+      "sha256": "23101a754e3185e7f1d63637a773f9d559a267f58f04892a9a48e17cd42430ef"
+    },
+    {
+      "file": "game_team/assets/volume/unit_stream.png",
+      "bytes": 85994,
+      "sha256": "b9c009f6f796f204d286bc8201c5eacb6170cb7977211fb776d0dc2e5c6d7eff"
+    },
+    {
+      "file": "game_team/assets/volume/unit_tag.png",
+      "bytes": 38986,
+      "sha256": "d7c37966354ddff528c5a949f01b812ef054f374009ef55c3f2aa1ac43fd875d"
+    },
+    {
+      "file": "game_team/assets/volume/unit_troll.png",
+      "bytes": 224129,
+      "sha256": "c9686b71fda4d146e7d4931ce41465c3720371f84552785569c296248fa09f07"
+    },
+    {
+      "file": "game_team/assets/volume/unit_truck.png",
+      "bytes": 111737,
+      "sha256": "0bf64edb2e9b49ad16b405fdc2df638561e09f0af867e5ed890701a15ae4e5a7"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/README.md",
+      "bytes": 3941,
+      "sha256": "22738648ad5a1e7cec8d3bc9dca69e9f4172829972da724ea637d36d9909e345"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/bear_motion_candidate.json",
+      "bytes": 1832,
+      "sha256": "190c6228da401d06d338ecc46b073a23b4ed46f5196cf5eef25c37085fa1fc47"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/bear_motion_final_candidates.jpg",
+      "bytes": 196960,
+      "sha256": "a8ef259a1fc4fc5d1279143f98f9b29fac497359d41109579250690bf85f3fcd"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/duck_motion_candidate.json",
+      "bytes": 13126,
+      "sha256": "3f6019c48ecb5b76b8ad56f3d0bc81636c65e5c701e2502059ea6e8bb011336e"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/duck_motion_final_candidates.jpg",
+      "bytes": 247576,
+      "sha256": "c7dcdbc9abbbb38e179cabee07ed06e1aed5d81d70de0665a5e40fa60c56c94a"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/final_asset_validation.json",
+      "bytes": 4428,
+      "sha256": "3f5524637c1d9e452bb2f9cd09a9f671cef0a5c4e6653660ca79c1bc373f21bc"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/grudge_alias_proposal.json",
+      "bytes": 2255,
+      "sha256": "17f607838687b7d140efc32e1ee7696a1553a5566efe6f7f1eee510137d4c077"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/grudge_portrait_candidate.png",
+      "bytes": 218628,
+      "sha256": "5168be3208829315e8593160a53d189a62642daf7124f10ee1b74b467e9943b1"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/motion_review.json",
+      "bytes": 1260,
+      "sha256": "e263e8ad5a96a07e9c8573dcfca4dde15ac9ad573f54f76bab2b71f395d2b290"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/static_asset_ledger.json",
+      "bytes": 46882,
+      "sha256": "b113718e0223bc65c374df245d778de92cc824154cbf2c496d3e5548ba48f085"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/static_contact_review.json",
+      "bytes": 8224,
+      "sha256": "f6a836b9b00d95023aadf4ecae3c32e0b1130f1e6e7a1517b3a99425d43c0b1a"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/static_validation.json",
+      "bytes": 209,
+      "sha256": "bdcbf44739862c54752c4f1c1a8c6428457cf7801a4f362136c3abf427a099b1"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/unit_contact_candidates.png",
+      "bytes": 1132393,
+      "sha256": "5ec00433a4f0e2c7fdc59008972245a51290351002e53344fab607bf9fa15647"
+    },
+    {
+      "file": "research/volume-restore-2026-12-28/video_source.json",
+      "bytes": 6940,
+      "sha256": "7c19f70c86ac431c7071f0e2c45a8aeced921dda9a726f3ce2b80c7c1cb281a7"
+    },
+    {
+      "file": "shared/art/anim/bear_fig_atk.png",
+      "bytes": 901423,
+      "sha256": "518d1813e7252dc2efce4a72c798e9fd6215fd22a9877188caec091529ba8a2f"
+    },
+    {
+      "file": "shared/art/board/portrait_bear.png",
+      "bytes": 79831,
+      "sha256": "bf33ce62b9db871660c44638d2be128d8414f291218329c0776ed6f184bbb73f"
+    },
+    {
+      "file": "shared/art/board/portrait_duck.png",
+      "bytes": 75258,
+      "sha256": "3e660378381ccbcf4c42055539ba6f924e7e05e802129f21042654b5660e444b"
+    },
+    {
+      "file": "shared/art/fx/bear_ship.png",
+      "bytes": 431518,
+      "sha256": "579ff900e6fe9f9e666353f03617a6cb11f6007c6fdbb24289650f1da3ed4208"
+    },
+    {
+      "file": "shared/art/fx/drop_determined.png",
+      "bytes": 76798,
+      "sha256": "a8420a863d62354e3303eac16b5dadf49a20101b3c1e92fe3ad67d40f267ca38"
+    },
+    {
+      "file": "shared/art/mobs/mobs9.png",
+      "bytes": 1652454,
+      "sha256": "305211da4406a556b420635b324026d2b951c68dceb35e7789e5aa67a5323e08"
+    },
+    {
+      "file": "shared/art/scenes/fig_market_top.jpg",
+      "bytes": 301874,
+      "sha256": "077aeebe52bbeec0557a0b783721f1dcbc38bc3602cfac91256f18027600cea0"
+    },
+    {
+      "file": "shared/art/scenes/fig_market_top_depth.png",
+      "bytes": 38767,
+      "sha256": "5aa6884507196c5f6a4e4e58fbfe748f2d6b83703ed2149f22c2ff765c84bdf2"
+    },
+    {
+      "file": "shared/art/scenes/fig_market_top_glow.png",
+      "bytes": 59247,
+      "sha256": "97a88d05433fda7b71a8808a16419235d0c216500e424cd39562100876bb2df8"
+    },
+    {
+      "file": "shared/art/scenes/taiwan_map.jpg",
+      "bytes": 125455,
+      "sha256": "3103369bcff08e05d68bd36bcd6e6fa2ec6c1e6eecaba6ab03ae4cceeadfcaea"
+    },
+    {
+      "file": "shared/art/scenes/taiwan_map_depth.png",
+      "bytes": 38187,
+      "sha256": "6059d71fcd274251e8ef398933daf8246a87c1aea7dfaca2be20629507c92d71"
+    },
+    {
+      "file": "shared/art/scenes/taiwan_map_glow.png",
+      "bytes": 45392,
+      "sha256": "c7a1019c74b3ce2b592a4f8d3c0093aee881dd89f332197249be13a7736118e9"
+    },
+    {
+      "file": "shared/art/story/intro.ogv",
+      "bytes": 14405980,
+      "sha256": "cf9063842f6f6459d9c223c56e592d6eba0aea632ddf826bacb69692a4f71f0c"
+    },
+    {
+      "file": "shared/art/ui/card_pow.png",
+      "bytes": 79744,
+      "sha256": "3c8c9b4c8cdc694aaae7ec1e209bfc0f947184a396c8a165e62a083c7ad99784"
+    },
+    {
+      "file": "shared/art/ui/card_skl.png",
+      "bytes": 65743,
+      "sha256": "f46da51d85c2c78a99fa3701a51c9d4589d8e68bbf6b55e52e855fd3993456c6"
+    },
+    {
+      "file": "shared/art/ui/icon_shield.png",
+      "bytes": 34879,
+      "sha256": "21ddea5cc290fccd88cd301ba26320c2f9dd783ae41bec4116ac8e636b784de1"
+    },
+    {
+      "file": "shared/art/ui/icon_sword.png",
+      "bytes": 20437,
+      "sha256": "2426b848fbc7122eed2877888e023b30e136b92bf5abf9b2f9c87ca57c40e2b1"
+    },
+    {
+      "file": "shared/art/ui/icon_up.png",
+      "bytes": 26029,
+      "sha256": "f804ad6c4a0ff360dd29917ee3206699ab4a5a4fd2870658d6a36bc7430e9a97"
+    },
+    {
+      "file": "shared/art/ui/tag.png",
+      "bytes": 39685,
+      "sha256": "3ea52cedd3ce45f8f0e257698272b3a2fe1a00a9bbf1b6f8c76a352b314cb443"
+    },
+    {
+      "file": "shared/data/taiwan_counties.json",
+      "bytes": 90043,
+      "sha256": "f23ebc99aeb192fd643675e1e58de189b2d173a2994a871cf77432af70c78b44"
+    },
+    {
+      "file": "tools/anim_src/bear_fig_atk_src.mp4",
+      "bytes": 2343268,
+      "sha256": "180412b943bb1c1efdebee248b3ab9d2104b71f6f6efea4661cc56c5ae810e85"
+    },
+    {
+      "file": "tools/anim_src/duck_one_scallion_ref.png",
+      "bytes": 5143788,
+      "sha256": "e92317993a4d32465fbad896323293703170bddad16c3e372cf67c4961dd3ae3"
+    },
+    {
+      "file": "tools/anim_src/duck_slam24_src.jpg",
+      "bytes": 7333413,
+      "sha256": "a4faa0eb7a4c9c2a4c53e22140bea2cd95d4d0569f300461398c6e386245914e"
+    },
+    {
+      "file": "tools/anim_src/story_v2/intro_src.mp4",
+      "bytes": 30383190,
+      "sha256": "5bbb601a284b863e45b3f5d3ab966811fc6e7c0749315dcff139c7af008dc12b"
+    },
+    {
+      "file": "tools/anim_src/top_bear_pose_src.jpg",
+      "bytes": 1237250,
+      "sha256": "709d44eb56feb22bb43bd52e8de1c34277f6ee65c8e18d3f082c8ff7d94fd570"
+    },
+    {
+      "file": "tools/anim_src/top_foe_paparazzo_pose_src.jpg",
+      "bytes": 1230774,
+      "sha256": "3d0e783245468c22129519b67bd4be59e590956f6b2d8f48ae70c82a21519f35"
+    },
+    {
+      "file": "tools/anim_src/top_foe_pundit_pose_src.jpg",
+      "bytes": 1105425,
+      "sha256": "c1e60cc0aa91a7f8236800521819d6ce491c37d90f9ba152c6766f01dce06625"
+    },
+    {
+      "file": "tools/anim_src/top_foe_troll_pose_src.jpg",
+      "bytes": 214768,
+      "sha256": "40d7e60ccf3cef3dc06fb371e539b15157ba8f9d9180b818b9b15867ad5c89f8"
+    }
+  ],
+  "archives": [
+    {
+      "filename": "Volume-restored-sources-01.zip",
+      "bytes": 59872142,
+      "sha256": "66a0b563aad2326f7af544ad9b3fe2054393dd764b3b668eccfb17e8995cea9b"
+    },
+    {
+      "filename": "Volume-restored-sources-02.zip",
+      "bytes": 33994466,
+      "sha256": "2cec431745501472ce18bfc56ef4c564e2d01736139e000417d74fa2cd5dbc59"
+    }
+  ],
+  "notes": [
+    "Reused existing local media; no new character meshes.",
+    "Derivatives retain original source hashes; archives contain no program source.",
+    "This provenance inventory is not a third-party rights clearance."
+  ]
+}
